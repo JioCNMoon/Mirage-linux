@@ -41,6 +41,7 @@ export SWIFT_HOME=/你的/解压根目录       # 该目录下应有 usr/lib/swi
 
 - Mirage 是固件/模拟器管理器：新建设备 → 选 Profile（Smart Band 10 Pro / Watch S5 等）→ 导入官方固件包 → 启动 → VNC 看屏幕、QMP/NSH 调试。
 - **UI 布局修复（2026-12-15）**：侧边栏按钮从 GTK4 下的竖排单字改回对齐 macOS 原版的 "New Device" 按钮 + "Filter" 菜单。源码快照见 `share/HubView.swift`。
+- **AstroBox 蓝牙桥接入（2026-12-30，已端到端实测）**：模拟器手环通过标准 H4 HCI over TCP 接入 AstroBox companion core，复用完整表盘 / 快应用 / Canopus 安装流程（实测 4.8MB 包装入成功，详见 [`e2e/README-AstroBox接入.md`](e2e/README-AstroBox接入.md)）。
 - 固件包需自行从 MiWear Firmware Archives 获取（Mirage 不内置固件）。
 
 ## 移植与许可证
